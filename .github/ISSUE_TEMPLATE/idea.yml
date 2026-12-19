@@ -1,0 +1,21 @@
+name: Idea or improvement
+description: A feature, a change in how something works, or a missing option.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or the problem, in your words. Why the current way does not work well for it.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help
+      description: How you imagine it. Screenshots or sketches are welcome.
+  - type: dropdown
+    id: engine
+    attributes:
+      label: For which database
+      options: [Oracle, PostgreSQL, Both, Not database-specific]

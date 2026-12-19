@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and how-to
+    url: https://github.com/opa-pa-ai/opa-pa-analyzer/discussions
+    about: Ask, share how you use OPA-PA, show your scripts.
+  - name: Documentation
+    url: https://opa-pa.com/docs/
+    about: Getting started and the script format guide (English, Spanish, Russian).
+  - name: Partners and sponsors
+    url: https://opa-pa.com/#partners
+    about: Strategic partners, founding partners and gold sponsors; write to sponsors@opa-pa.com.

@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. Please remove anything confidential first: host names, user names, passwords,
+        real SQL text or data in logs and screenshots. Issues are public.
+  - type: input
+    id: version
+    attributes:
+      label: OPA-PA version
+      description: Help → About OPA-PA, e.g. 0.10.0-beta.6
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Your system
+      options: [Windows x64, macOS Apple silicon, macOS Intel, Linux x64]
+    validations:
+      required: true
+  - type: input
+    id: database
+    attributes:
+      label: Database and version
+      description: e.g. Oracle 19c Enterprise Edition (RAC, multitenant), PostgreSQL 17; or "mock mode"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw. The script or dashboard name helps.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or error text
+      description: The database error from the view's tab, or the end of opa.log (Help → Open logs folder).
+      render: text
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional. Drag an image here.

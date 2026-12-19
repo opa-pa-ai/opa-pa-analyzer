@@ -1,0 +1,34 @@
+name: Script or dashboard request
+description: A diagnostic script, report or dashboard you would like OPA-PA to ship.
+labels: [script-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can also write it yourself: every view is a SQL file with a short YAML header
+        (https://opa-pa.com/docs/en/script-format/), and app.opa-pa.com converts existing SQL*Plus and psql scripts.
+        Sharing a script you already use is welcome; please share only what you may share publicly.
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Database
+      options: [Oracle, PostgreSQL]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it show, and when do you need it?
+      description: e.g. "undo usage by session, during long-running batch jobs"
+    validations:
+      required: true
+  - type: textarea
+    id: sql
+    attributes:
+      label: Query you use today (optional)
+      render: sql
+  - type: input
+    id: versions
+    attributes:
+      label: Database versions and options
+      description: e.g. 19c with Diagnostics Pack; PostgreSQL 16 with pg_stat_statements
